@@ -76,3 +76,20 @@ streamlit run app.py
 
 ## Author
 Shrushti Kulkarni
+
+## Dataset
+
+This project uses the Condition Monitoring of Hydraulic Systems dataset from the UCI Machine Learning Repository.
+
+**Dataset Source:**
+https://archive.ics.uci.edu/dataset/447/condition+monitoring+of+hydraulic+systems
+
+### Dataset Information
+- 2,205 hydraulic system cycles.
+- 17 sensor measurement files.
+- 1 profile file containing operating condition labels.
+
+### Target Classes
+- No Leakage
+- Weak Leakage
+- Severe Leakage
