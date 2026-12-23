@@ -93,3 +93,18 @@ https://archive.ics.uci.edu/dataset/447/condition+monitoring+of+hydraulic+system
 - No Leakage
 - Weak Leakage
 - Severe Leakage
+
+## Project Screenshots
+
+### Model Accuracy
+![Model Accuracy](01_model_accuracy.png.png)
+
+### Confusion Matrix
+![Confusion Matrix](02_confusion_matrix.png.png)
+
+### Feature Importance
+![Feature Importance](03_feature_importance.png)
+
+### Streamlit Application
+![Streamlit Predictions](04_streamlit_predictions.png)
+
